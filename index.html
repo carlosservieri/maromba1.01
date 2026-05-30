@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Energético Mansão Maromba | Sabor Energético</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Grotesk:wght@400;700&family=Syne:wght@800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Top Brutalist Navigation -->
+  <header>
+    <div class="nav-container">
+      <div class="logo-container">
+        <svg class="logo-svg" viewBox="0 0 100 100">
+          <!-- Skull representation from the Mansão Maromba flag -->
+          <circle cx="50" cy="45" r="30" />
+          <path d="M35,65 L38,80 L62,80 L65,65 Z" />
+          <!-- Eyepatch -->
+          <path d="M25,30 L65,55" stroke="#000000" stroke-width="8" />
+          <circle cx="35" cy="45" r="6" fill="#000000" />
+          <circle cx="65" cy="45" r="6" fill="#000000" />
+          <!-- Bandana Knot details -->
+          <path d="M20,25 Q10,20 15,10 Q25,15 20,25" />
+        </svg>
+        <div class="logo-text">
+          Energético
+          <span>Mansão Maromba</span>
+        </div>
+      </div>
+
+      <nav class="nav-links">
+        <button class="nav-btn active-combo" onclick="selectCombo('all')">Todos</button>
+        <button class="nav-btn" onclick="selectCombo('sideral')">Sideral</button>
+        <button class="nav-btn" onclick="selectCombo('lunar')">Lunar</button>
+        <button class="nav-btn" onclick="selectCombo('cometa')">Cometa</button>
+        <button class="nav-btn" onclick="selectCombo('krypto')">Krypto</button>
+        <button class="nav-btn" onclick="selectCombo('orbita')">Órbita</button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Sliding Marquee Message -->
+  <section class="marquee-container">
+    <div class="marquee-content">
+      💥 Energético Mansão Maromba • Sabor Energético • Hipertrofia Extrema • Pump Brutal • 100% Maromba • Sem Limites para o Crescimento • Beba e Esmague • 💥 Energético Mansão Maromba • Sabor Energético • Hipertrofia Extrema • Pump Brutal • 100% Maromba • Sem Limites para o Crescimento • Beba e Esmague •
+    </div>
+  </section>
+
+  <!-- Main Hero Section -->
+  <section class="hero-section">
+    <div class="hero-content">
+      <div class="hero-tag">Abaixo de 10% de Gordura apenas com Foco</div>
+      <h1 class="hero-title">Energético<br>Mansão<br>Maromba</h1>
+      <div class="hero-slogan">"Sabor Energético"</div>
+      
+      <p class="hero-description">
+        O combustível definitivo para quem treina até a falha. Desenvolvido para amplificar a vascularização, acelerar a hipertrofia e fornecer energia pura. A fórmula brutal que você precisa para dominar a academia.
+      </p>
+
+      <div class="hero-stats">
+        <div class="stat-card">
+          <div class="stat-value">8% VOL</div>
+          <div class="stat-label">Teor Alcoólico</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-value">1 LITRO</div>
+          <div class="stat-label">Volume Líquido</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-value">EXTREMO</div>
+          <div class="stat-label">Pump Muscular</div>
+        </div>
+      </div>
+
+      <div class="cta-container">
+        <button class="btn-brutal" onclick="scrollToElement('products')">Esmagar Compra</button>
+        <button class="btn-brutal-secondary" onclick="scrollToElement('simulador')">Calcular Dose</button>
+      </div>
+    </div>
+
+    <!-- Hero Product Mockup Viewport -->
+    <div class="hero-mockup-wrapper" id="hero-showcase">
+      <div class="hero-mockup-container">
+        <!-- RENDER MOCKUP REAL -->
+        <img id="hero-mockup-real-img" class="hero-mockup-img" src="" alt="Mockup Principal Energético">
+        
+        <!-- Brutalist visual loader/placeholder requesting the mockup -->
+        <div class="hero-mockup-placeholder-content" id="hero-placeholder-ui">
+          <svg class="placeholder-skull" viewBox="0 0 100 100">
+            <path d="M50,15 C30,15 20,25 20,45 C20,60 30,70 35,70 L35,85 C35,87 37,89 40,89 L60,89 C63,89 65,87 65,85 L65,70 C70,70 80,60 80,45 C80,25 70,15 50,15 Z" />
+            <circle cx="38" cy="45" r="8" fill="#000000" />
+            <circle cx="62" cy="45" r="8" fill="#000000" />
+            <rect x="42" y="65" width="4" height="12" fill="#000000" />
+            <rect x="50" y="65" width="4" height="12" fill="#000000" />
+            <rect x="58" y="65" width="4" height="12" fill="#000000" />
+          </svg>
+          <div class="placeholder-title">Aguardando Imagem Real</div>
+          <div class="placeholder-desc">
+            Insira o arquivo final da garrafa com fundo transparente de 1000px x 1000px no contêiner acima.
+          </div>
+          <span class="mockup-size-tag">src="moc_energetico_principal.png"</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Products Section -->
+  <section class="products-section" id="products">
+    <div class="section-header">
+      <h2 class="section-title">Escolha seu <span>Combustível</span></h2>
+      <p class="section-subtitle">Fórmula Brutal para Hipertrofia Espacial</p>
+    </div>
+
+    <div class="products-grid">
+      <!-- 1. COMBO SIDERAL -->
+      <div class="product-card" data-combo="sideral" style="--card-accent: #ff007f; --card-accent-alpha: rgba(255, 0, 127, 0.15)">
+        <div class="product-badge">Mais Procurado</div>
+        <div class="product-mockup-wrapper">
+          <img class="product-mockup-img" id="moc-img-sideral" src="" alt="Mockup Combo Sideral">
+          <div class="product-mockup-placeholder" id="moc-ui-sideral">
+            <div class="placeholder-bottle-shape"></div>
+            <span class="mockup-size-tag">moc_sideral_melancia.png</span>
+          </div>
+        </div>
+        <div class="product-info-block">
+          <h3 class="product-title">Combo Sideral</h3>
+          <div class="product-specs">
+            <span class="spec-tag highlight">Melancia</span>
+            <span class="spec-tag">Gin</span>
+            <span class="spec-tag">Energético</span>
+          </div>
+          <p class="product-formula">Mix explosivo de melancia, gin nacional e doses brutais de taurina espacial.</p>
+        </div>
+        <div class="product-footer">
+          <div class="product-price"><span>R$</span>49,90</div>
+          <button class="btn-buy" onclick="buyProduct('Combo Sideral')">Adicionar ao Treino</button>
+        </div>
+      </div>
+
+      <!-- 2. COMBO LUNAR -->
+      <div class="product-card" data-combo="lunar" style="--card-accent: #00e5ff; --card-accent-alpha: rgba(0, 229, 255, 0.15)">
+        <div class="product-mockup-wrapper">
+          <img class="product-mockup-img" id="moc-img-lunar" src="" alt="Mockup Combo Lunar">
+          <div class="product-mockup-placeholder" id="moc-ui-lunar">
+            <div class="placeholder-bottle-shape" style="--card-accent: #00e5ff"></div>
+            <span class="mockup-size-tag">moc_lunar_vodka.png</span>
+          </div>
+        </div>
+        <div class="product-info-block">
+          <h3 class="product-title">Combo Lunar</h3>
+          <div class="product-specs">
+            <span class="spec-tag highlight">Blueberry</span>
+            <span class="spec-tag">Vodka</span>
+            <span class="spec-tag">Energético</span>
+          </div>
+          <p class="product-formula">Foco cirúrgico e energia constante com a combinação icônica lunar.</p>
+        </div>
+        <div class="product-footer">
+          <div class="product-price"><span>R$</span>49,90</div>
+          <button class="btn-buy" onclick="buyProduct('Combo Lunar')">Adicionar ao Treino</button>
+        </div>
+      </div>
+
+      <!-- 3. COMBO COMETA -->
+      <div class="product-card" data-combo="cometa" style="--card-accent: #ffffff; --card-accent-alpha: rgba(255, 255, 255, 0.15)">
+        <div class="product-mockup-wrapper">
+          <img class="product-mockup-img" id="moc-img-cometa" src="" alt="Mockup Combo Cometa">
+          <div class="product-mockup-placeholder" id="moc-ui-cometa">
+            <div class="placeholder-bottle-shape" style="--card-accent: #ffffff"></div>
+            <span class="mockup-size-tag">moc_cometa_coconut.png</span>
+          </div>
+        </div>
+        <div class="product-info-block">
+          <h3 class="product-title">Combo Cometa</h3>
+          <div class="product-specs">
+            <span class="spec-tag highlight">Coconut</span>
+            <span class="spec-tag">Whisky</span>
+            <span class="spec-tag">Energético</span>
+          </div>
+          <p class="product-formula">Sabor marcante de coco tropical com whisky premium envelhecido.</p>
+        </div>
+        <div class="product-footer">
+          <div class="product-price"><span>R$</span>54,90</div>
+          <button class="btn-buy" onclick="buyProduct('Combo Cometa')">Adicionar ao Treino</button>
+        </div>
+      </div>
+
+      <!-- 4. COMBO KRYPTO -->
+      <div class="product-card" data-combo="krypto" style="--card-accent: #39ff14; --card-accent-alpha: rgba(57, 255, 20, 0.15)">
+        <div class="product-mockup-wrapper">
+          <img class="product-mockup-img" id="moc-img-krypto" src="" alt="Mockup Combo Krypto">
+          <div class="product-mockup-placeholder" id="moc-ui-krypto">
+            <div class="placeholder-bottle-shape" style="--card-accent: #39ff14"></div>
+            <span class="mockup-size-tag">moc_krypto_apple.png</span>
+          </div>
+        </div>
+        <div class="product-info-block">
+          <h3 class="product-title">Combo Krypto</h3>
+          <div class="product-specs">
+            <span class="spec-tag highlight">Maçã Verde</span>
+            <span class="spec-tag">Whisky</span>
+            <span class="spec-tag">Energético</span>
+          </div>
+          <p class="product-formula">Acidez extrema da maçã verde misturada ao vigor do whisky bruto.</p>
+        </div>
+        <div class="product-footer">
+          <div class="product-price"><span>R$</span>54,90</div>
+          <button class="btn-buy" onclick="buyProduct('Combo Krypto')">Adicionar ao Treino</button>
+        </div>
+      </div>
+
+      <!-- 5. COMBO ÓRBITA -->
+      <div class="product-card" data-combo="orbita" style="--card-accent: #ffea00; --card-accent-alpha: rgba(255, 234, 0, 0.15)">
+        <div class="product-badge">Limitado</div>
+        <div class="product-mockup-wrapper">
+          <img class="product-mockup-img" id="moc-img-orbita" src="" alt="Mockup Combo Órbita">
+          <div class="product-mockup-placeholder" id="moc-ui-orbita">
+            <div class="placeholder-bottle-shape" style="--card-accent: #ffea00"></div>
+            <span class="mockup-size-tag">moc_orbita_berry.png</span>
+          </div>
+        </div>
+        <div class="product-info-block">
+          <h3 class="product-title">Combo Órbita</h3>
+          <div class="product-specs">
+            <span class="spec-tag highlight">Colorsberry</span>
+            <span class="spec-tag">Whisky</span>
+            <span class="spec-tag">Energético</span>
+          </div>
+          <p class="product-formula">Explosão frutada multicolorida e indescritível com kick extremo.</p>
+        </div>
+        <div class="product-footer">
+          <div class="product-price"><span>R$</span>59,90</div>
+          <button class="btn-buy" onclick="buyProduct('Combo Órbita')">Adicionar ao Treino</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Hipertrofia Dose Simulator (Heavy Brutalist Form) -->
+  <section class="simulator-section" id="simulador">
+    <div class="simulator-container">
+      <div class="sim-form">
+        <h2 class="sim-title">Pump & Dose Simulator</h2>
+        <p class="sim-desc">
+          Evite o catabolismo. Insira seu peso atual e a intensidade do seu treinamento para calcular a dose recomendada do Energético para maximizar a hipertrofia e vascularização durante o treino.
+        </p>
+
+        <div class="form-group">
+          <label class="form-label" for="weight">Peso Corporal (kg)</label>
+          <div class="brutal-input-container">
+            <button type="button" class="btn-step" onclick="stepValue('weight', -5)">-</button>
+            <input class="form-input-brutal" type="number" id="weight" value="85" min="50" max="150" oninput="calculatePump()">
+            <button type="button" class="btn-step" onclick="stepValue('weight', 5)">+</button>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="duration">Duração do Treino (minutos)</label>
+          <div class="brutal-input-container">
+            <button type="button" class="btn-step" onclick="stepValue('duration', -15)">-</button>
+            <input class="form-input-brutal" type="number" id="duration" value="90" min="30" max="240" oninput="calculatePump()">
+            <button type="button" class="btn-step" onclick="stepValue('duration', 15)">+</button>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="combo-select">Combo de Preferência</label>
+          <select class="form-select-brutal" id="combo-select" onchange="calculatePump()">
+            <option value="sideral">Combo Sideral (Melancia)</option>
+            <option value="lunar">Combo Lunar (Blueberry)</option>
+            <option value="cometa">Combo Cometa (Coconut)</option>
+            <option value="krypto">Combo Krypto (Maçã Verde)</option>
+            <option value="orbita" selected>Combo Órbita (Colorsberry)</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="sim-results">
+        <div class="result-box">
+          <div class="result-dose" id="calculated-dose">750ml</div>
+        </div>
+        
+        <div class="result-metrics">
+          <div class="metric-card">
+            <div class="metric-title">Nível do Pump</div>
+            <div class="metric-value" id="calculated-pump" style="color: var(--accent-secondary)">GIGANTE</div>
+          </div>
+          <div class="metric-card">
+            <div class="metric-title">Taurina Ativa</div>
+            <div class="metric-value" id="calculated-taurine">3200mg</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Hardcore Brutalist Footer -->
+  <footer>
+    <div class="footer-container">
+      <div class="footer-brand">
+        <div class="logo-container">
+          <svg class="logo-svg" viewBox="0 0 100 100" style="fill: var(--accent-secondary)">
+            <circle cx="50" cy="45" r="30" />
+            <path d="M35,65 L38,80 L62,80 L65,65 Z" />
+            <path d="M25,30 L65,55" stroke="#000000" stroke-width="8" />
+            <circle cx="35" cy="45" r="6" fill="#000000" />
+            <circle cx="65" cy="45" r="6" fill="#000000" />
+          </svg>
+          <div class="logo-text">
+            Energético
+            <span style="color: var(--accent-secondary)">Mansão Maromba</span>
+          </div>
+        </div>
+        <p class="footer-text">
+          Energético Mansão Maromba é uma marca de energético hardcore dedicada aos guerreiros que buscam a verdadeira glória do pump muscular. Treine pesado, coma limpo, beba Energético.
+        </p>
+        <div class="footer-warning">
+          ATENÇÃO: Produto extremamente concentrado. Não recomendado para frangos ou pessoas sensíveis a treinos insanos. Contém teor de energia espacial.
+        </div>
+      </div>
+
+      <div class="footer-links">
+        <h4 class="footer-title">Siga a Mansão</h4>
+        <div class="social-links">
+          <a href="#" class="social-icon">IG</a>
+          <a href="#" class="social-icon">YT</a>
+          <a href="#" class="social-icon">TK</a>
+        </div>
+      </div>
+
+      <div class="copyright">
+        <div>© 2026 ENERGÉTICO MANSÃO MAROMBA. TODOS OS DIREITOS RESERVADOS.</div>
+        <div>FORÇA E HONRA.</div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Hardcore Gym Audio Widget -->
+  <div class="audio-control-floating brutal-border" id="audio-widget">
+    <button class="btn-audio" onclick="toggleGymAudio()">
+      <span class="audio-icon">🔈</span> <span class="audio-text">PUMP SOUND: OFF</span>
+    </button>
+    <!-- Background High-Energy Workout Music -->
+    <audio id="bg-workout-music" loop preload="auto">
+      <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-8.mp3" type="audio/mpeg">
+    </audio>
+    <!-- Background Gym Iron Ambience Clangs -->
+    <audio id="bg-gym-ambience" preload="auto">
+      <source src="https://assets.mixkit.co/active_storage/sfx/2568/2568-84.wav" type="audio/wav">
+    </audio>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
